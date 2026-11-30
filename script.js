@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
     
     // 1. Typing Effect
-    const textArray = ["Full Stack Developer", "Report Specialist", "IT Officer", "Problem Solver"];
+    const textArray = ["Managing Director", "Full Stack Developer", "Report Specialist", "Problem Solver"];
     const typingDelay = 100;
     const erasingDelay = 50;
     const newTextDelay = 2000;
