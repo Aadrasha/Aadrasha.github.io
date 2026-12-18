@@ -3,14 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0f172a">
-
+    
     <!-- STRONG SEO TAGS -->
     <title>Aadrasa Poudel | MD at Ananta Technologies | Full Stack Developer</title>
     <meta name="description" content="Official portfolio of Er. Aadrasa Poudel, Managing Director of Ananta Technologies. Full Stack Developer and Report Writing Specialist based in Pokhara, Nepal. Expert in Python, Django, AI, and IT solutions.">
     <meta name="keywords" content="Aadrasa Poudel, Ananta Technologies, MD Ananta Technologies, IT Company Pokhara, Full Stack Developer Nepal, Django Developer Pokhara, Software Company Nepal">
     <meta name="author" content="Aadrasa Poudel">
-    <link rel="canonical" href="https://aadrashapoudel10.com.np/">
+    <link rel="canonical" href="https://aadrashapoudel10.com.np/" />
 
     <!-- OPEN GRAPH -->
     <meta property="og:type" content="website">
@@ -19,47 +18,19 @@
     <meta property="og:description" content="Managing Director at Ananta Technologies & Full Stack Developer specializing in secure, scalable web applications.">
     <meta property="og:image" content="https://aadrashapoudel10.com.np/assets/profile.jpg">
 
-    <!-- STRUCTURED DATA (SEO) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Aadrasa Poudel",
-      "jobTitle": "Managing Director",
-      "worksFor": { "@type": "Organization", "name": "Ananta Technologies" },
-      "url": "https://aadrashapoudel10.com.np/",
-      "image": "https://aadrashapoudel10.com.np/assets/profile.jpg",
-      "email": "mailto:aadrasha10@gmail.com",
-      "address": { "@type": "PostalAddress", "addressLocality": "Pokhara", "addressCountry": "NP" },
-      "sameAs": ["https://github.com/Aadrasha"]
-    }
-    </script>
-
-    <!-- PRE-CONNECT (faster font loading) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <!-- GOOGLE FONTS & ICONS -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
-    <!-- Tells CSS that JS is available (prevents invisible content if JS is off) -->
-    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <a href="#home" class="logo">Aadrasa<span>.</span></a>
-
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <ul class="nav-links" id="navLinks">
+    <nav class="navbar">
+        <div class="logo">Aadrasa<span>.</span></div>
+        <ul class="nav-links">
             <li><a href="#home" class="active">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#company">Ananta Tech</a></li>
+            <li><a href="#company">Ananta Tech</a></li> 
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
@@ -72,9 +43,9 @@
         <div class="hero-content fade-in">
             <h3 class="greeting">Hello, I'm</h3>
             <h1 class="name">Aadrasa Poudel</h1>
-            <h2 class="role">I am a <span class="typing-text">Managing Director</span></h2>
+            <h2 class="role">I am a <span class="typing-text"></span></h2>
             <p class="desc"><strong>Managing Director at Ananta Technologies.</strong> Certified Computer Engineer specializing in secure, scalable web applications and meticulous technical documentation.</p>
-
+            
             <div class="hero-btns">
                 <a href="assets/Aadrasha_Poudel_CV.pdf" download class="btn btn-primary">
                     <i class="fas fa-download"></i> Download CV
@@ -82,14 +53,9 @@
                 <a href="#contact" class="btn btn-secondary">Contact Me</a>
             </div>
         </div>
-
+        
         <div class="hero-image fade-in">
-            <img src="profile.jpg"
-                 alt="Aadrasa Poudel - MD Ananta Technologies"
-                 width="400" height="400"
-                 fetchpriority="high"
-                 decoding="async"
-                 onerror="this.onerror=null;this.src='https://via.placeholder.com/400x400/1e293b/6366f1?text=Your+Photo'">
+            <img src="profile.jpg" alt="Aadrasha Poudel - MD Ananta Technologies" onerror="this.src='https://via.placeholder.com/400x400/1e293b/6366f1?text=Your+Photo'">
         </div>
     </section>
 
@@ -98,24 +64,17 @@
         <h2 class="section-title fade-in">About <span>Me</span></h2>
         <div class="glass-card about-card fade-in">
             <p>I am a <strong>Certified Computer Engineer</strong> and <strong>Full Stack Developer</strong> specializing in secure, scalable web applications. Currently, I serve as the <strong>Managing Director of Ananta Technologies</strong>, leading a team of brilliant engineers to deliver top-tier IT solutions.</p>
-            <p>Beyond writing code, I am a <strong>Report Writing &amp; Documentation Specialist</strong> with over 5 years of freelance experience. I have helped numerous international clients craft flawless university admission packages and official documentation.</p>
+            <p>Beyond writing code, I am a <strong>Report Writing & Documentation Specialist</strong> with over 5 years of freelance experience. I have helped numerous international clients craft flawless university admission packages and official documentation.</p>
             <p>I also bring 3+ years of teaching experience, which has sharpened my ability to simplify complex concepts and communicate with clarity. Whether it's building a scalable e-commerce backend or mentoring students, I focus on delivering work that is accurate, secure, and built to last.</p>
         </div>
     </section>
 
-    <!-- COMPANY SECTION -->
+    <!-- NEW: Company Section -->
     <section id="company" class="section">
         <h2 class="section-title fade-in">Ananta <span>Technologies</span></h2>
-
-        <!-- Company Intro + LOGO -->
+        
+        <!-- Company Intro -->
         <div class="glass-card company-intro fade-in">
-            <img class="company-logo"
-                 src="assets/ananta-logo.png"
-                 alt="Ananta Technologies — company logo"
-                 width="90" height="90"
-                 loading="lazy"
-                 decoding="async"
-                 onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Ananta+Tech&background=06b6d4&color=0f172a&size=240&bold=true'">
             <h3>Innovating the Future of Digital Solutions</h3>
             <p>Founded in Pokhara, Nepal, <strong>Ananta Technologies</strong> is a premier IT company driven by a passion for innovation. The word "Ananta" means infinite, reflecting our endless commitment to providing high-quality digital solutions. We are a team of 4 dedicated engineers specializing in everything from custom software to digital marketing.</p>
         </div>
@@ -123,28 +82,22 @@
         <!-- Company Services -->
         <h3 class="sub-heading fade-in">Our Core Services</h3>
         <div class="services-grid fade-in">
-            <div class="service-tag"><i class="fas fa-globe"></i> Website Design &amp; Development</div>
+            <div class="service-tag"><i class="fas fa-globe"></i> Website Design & Development</div>
             <div class="service-tag"><i class="fas fa-laptop-code"></i> Web Application Development</div>
             <div class="service-tag"><i class="fas fa-cogs"></i> Software Development</div>
             <div class="service-tag"><i class="fas fa-mobile-alt"></i> Mobile Application Development</div>
-            <div class="service-tag"><i class="fas fa-briefcase"></i> Freelancing &amp; Outsourcing Services</div>
-            <div class="service-tag"><i class="fas fa-network-wired"></i> IT Consultancy &amp; Technical Support</div>
-            <div class="service-tag"><i class="fas fa-palette"></i> UI/UX &amp; Graphic Design</div>
-            <div class="service-tag"><i class="fas fa-rocket"></i> Digital Solutions &amp; Project Development</div>
+            <div class="service-tag"><i class="fas fa-briefcase"></i> Freelancing & Outsourcing Services</div>
+            <div class="service-tag"><i class="fas fa-network-wired"></i> IT Consultancy & Technical Support</div>
+            <div class="service-tag"><i class="fas fa-palette"></i> UI/UX & Graphic Design</div>
+            <div class="service-tag"><i class="fas fa-rocket"></i> Digital Solutions & Project Development</div>
         </div>
 
         <!-- The Team -->
         <h3 class="sub-heading fade-in">Meet The Team</h3>
         <div class="team-grid">
-
             <!-- MD -->
             <div class="glass-card team-card fade-in">
-                <div class="team-photo">
-                    <img src="assets/team/aadrasa.jpg"
-                         alt="Er. Aadrasa Poudel — Managing Director of Ananta Technologies"
-                         width="120" height="120" loading="lazy" decoding="async"
-                         onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Aadrasa+Poudel&background=6366f1&color=ffffff&size=240&bold=true'">
-                </div>
+                <div class="team-icon"><i class="fas fa-user-tie"></i></div>
                 <h4>Er. Aadrasa Poudel</h4>
                 <span class="team-role">Managing Director (MD)</span>
                 <p>Leading the company's vision with a strong foundation in Full Stack Development and IT infrastructure. He drives Ananta Tech's mission to deliver secure, innovative, and scalable software solutions globally.</p>
@@ -152,12 +105,7 @@
 
             <!-- CEO -->
             <div class="glass-card team-card fade-in">
-                <div class="team-photo">
-                    <img src="assets/team/ranjan.jpg"
-                         alt="Er. Ranjan Poudel — Chief Executive Officer of Ananta Technologies"
-                         width="120" height="120" loading="lazy" decoding="async"
-                         onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Ranjan+Poudel&background=6366f1&color=ffffff&size=240&bold=true'">
-                </div>
+                <div class="team-icon"><i class="fas fa-user-tie"></i></div>
                 <h4>Er. Ranjan Poudel</h4>
                 <span class="team-role">Chief Executive Officer (CEO)</span>
                 <p>Overseeing day-to-day operations and strategic growth. With a sharp engineering mind, he ensures that every project meets the highest standards of technical excellence and client satisfaction.</p>
@@ -165,12 +113,7 @@
 
             <!-- Marketing Manager -->
             <div class="glass-card team-card fade-in">
-                <div class="team-photo">
-                    <img src="assets/team/sujal.jpg"
-                         alt="Er. Sujal Poudel — Marketing Manager of Ananta Technologies"
-                         width="120" height="120" loading="lazy" decoding="async"
-                         onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Sujal+Poudel&background=6366f1&color=ffffff&size=240&bold=true'">
-                </div>
+                <div class="team-icon"><i class="fas fa-bullhorn"></i></div>
                 <h4>Er. Sujal Poudel</h4>
                 <span class="team-role">Marketing Manager</span>
                 <p>Driving the company's brand presence and digital reach. He bridges the gap between complex technical solutions and client needs through strategic marketing and digital outreach.</p>
@@ -178,17 +121,11 @@
 
             <!-- Supervisor -->
             <div class="glass-card team-card fade-in">
-                <div class="team-photo">
-                    <img src="assets/team/suman.jpg"
-                         alt="Er. Suman Sharma — Supervisor at Ananta Technologies"
-                         width="120" height="120" loading="lazy" decoding="async"
-                         onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Suman+Sharma&background=6366f1&color=ffffff&size=240&bold=true'">
-                </div>
+                <div class="team-icon"><i class="fas fa-clipboard-check"></i></div>
                 <h4>Er. Suman Sharma</h4>
                 <span class="team-role">Supervisor</span>
                 <p>Ensuring operational excellence and quality assurance. He meticulously oversees project lifecycles, coordinating the team to ensure timely delivery and flawless execution.</p>
             </div>
-
         </div>
     </section>
 
@@ -266,7 +203,7 @@
                 <div class="project-header">
                     <i class="fas fa-shopping-cart"></i>
                     <div class="links">
-                        <a href="https://github.com/Aadrasha" target="_blank" rel="noopener noreferrer" aria-label="View Electronic Store Platform on GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://github.com/Aadrasha" target="_blank"><i class="fab fa-github"></i></a>
                     </div>
                 </div>
                 <h3>Electronic Store Platform</h3>
@@ -278,7 +215,7 @@
                 <div class="project-header">
                     <i class="fas fa-shield-alt"></i>
                     <div class="links">
-                        <a href="https://github.com/Aadrasha" target="_blank" rel="noopener noreferrer" aria-label="View Smart Intrusion Detection on GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://github.com/Aadrasha" target="_blank"><i class="fab fa-github"></i></a>
                     </div>
                 </div>
                 <h3>Smart Intrusion Detection</h3>
@@ -290,7 +227,7 @@
                 <div class="project-header">
                     <i class="fas fa-newspaper"></i>
                     <div class="links">
-                        <a href="https://github.com/Aadrasha" target="_blank" rel="noopener noreferrer" aria-label="View Fake News Detection on GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://github.com/Aadrasha" target="_blank"><i class="fab fa-github"></i></a>
                     </div>
                 </div>
                 <h3>Fake News Detection</h3>
@@ -348,22 +285,22 @@
                 </div>
                 <div class="info-item">
                     <i class="fab fa-github"></i>
-                    <span><a href="https://github.com/Aadrasha" target="_blank" rel="noopener noreferrer" class="info-link">github.com/Aadrasha</a></span>
+                    <span><a href="https://github.com/Aadrasha" target="_blank" style="color: var(--text-muted); text-decoration: none;">github.com/Aadrasha</a></span>
                 </div>
             </div>
 
+            <!-- REPLACE 'YOUR_FORM_ID_HERE' WITH YOUR FORMSPREE ID -->
             <form class="contact-form" action="https://formspree.io/f/xbgodbla" method="POST">
                 <div class="input-group">
-                    <input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+                    <input type="text" name="name" placeholder="Your Name" required>
                 </div>
                 <div class="input-group">
-                    <input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
                 </div>
                 <div class="input-group">
                     <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
                 </div>
                 <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
-                <p class="form-status" role="status" aria-live="polite"></p>
             </form>
         </div>
     </section>
@@ -372,6 +309,6 @@
         <p>&copy; 2026 Aadrasa Poudel | Ananta Technologies. All rights reserved.</p>
     </footer>
 
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
 </body>
 </html>
